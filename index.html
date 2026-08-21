@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VelocityX – Premium 3D Car Showroom. Explore the world's most exclusive luxury and performance vehicles with an immersive showroom experience." />
+  <title>VelocityX – Premium Car Showroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">VelocityX</div>
+      <div class="preloader-bar-wrapper">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <div class="preloader-percent" id="preloaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">⬡</span>
+      <span class="logo-text">VelocityX</span>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#featured" class="nav-link">Models</a></li>
+      <li><a href="#showcase" class="nav-link">Showcase</a></li>
+      <li><a href="#specs" class="nav-link">Specs</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Book a Test Drive</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="particles" id="particles"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">
+        <span class="badge-dot"></span>NEW 2026 COLLECTION
+      </div>
+      <h1 class="hero-title" id="heroTitle">
+        <span class="title-line" id="titleLine1">DRIVE THE</span>
+        <span class="title-line gradient-text" id="titleLine2">FUTURE</span>
+        <span class="title-line" id="titleLine3">TODAY</span>
+      </h1>
+      <p class="hero-sub" id="heroSub">
+        Experience unrivaled performance, elegance, and cutting-edge technology
+        in our exclusive 2026 lineup. Luxury redefined.
+      </p>
+      <div class="hero-actions" id="heroActions">
+        <a href="#featured" class="btn-primary">
+          <span>Explore Models</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#showcase" class="btn-secondary">
+          <span>&#9654; Watch Film</span>
+        </a>
+      </div>
+
+      <div class="hero-stats" id="heroStats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="320">0</span>
+          <span class="stat-unit">km/h</span>
+          <span class="stat-label">Top Speed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="2">0</span>
+          <span class="stat-unit">.8s</span>
+          <span class="stat-label">0-100 km/h</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="650">0</span>
+          <span class="stat-unit">hp</span>
+          <span class="stat-label">Horsepower</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-car-wrapper" id="heroCarWrapper">
+      <div class="car-3d-stage" id="car3dStage">
+        <div class="car-glow"></div>
+        <img
+          src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1200&q=90&auto=format&fit=crop"
+          alt="Featured luxury car"
+          class="hero-car-img"
+          id="heroCarImg"
+        />
+        <div class="car-shadow"></div>
+        <div class="car-reflection"></div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>LUXURY</span><span class="mx">&#9670;</span>
+      <span>PERFORMANCE</span><span class="mx">&#9670;</span>
+      <span>INNOVATION</span><span class="mx">&#9670;</span>
+      <span>ELEGANCE</span><span class="mx">&#9670;</span>
+      <span>POWER</span><span class="mx">&#9670;</span>
+      <span>SPEED</span><span class="mx">&#9670;</span>
+      <span>PRESTIGE</span><span class="mx">&#9670;</span>
+      <span>LUXURY</span><span class="mx">&#9670;</span>
+      <span>PERFORMANCE</span><span class="mx">&#9670;</span>
+      <span>INNOVATION</span><span class="mx">&#9670;</span>
+      <span>ELEGANCE</span><span class="mx">&#9670;</span>
+      <span>POWER</span><span class="mx">&#9670;</span>
+      <span>SPEED</span><span class="mx">&#9670;</span>
+      <span>PRESTIGE</span><span class="mx">&#9670;</span>
+    </div>
+  </div>
+
+  <!-- FEATURED MODELS -->
+  <section class="featured" id="featured">
+    <div class="section-header">
+      <span class="section-tag" data-scroll>OUR LINEUP</span>
+      <h2 class="section-title" data-scroll>
+        Featured <span class="gradient-text">Models</span>
+      </h2>
+      <p class="section-sub" data-scroll>Handpicked masterpieces that define automotive excellence</p>
+    </div>
+
+    <div class="cars-grid" id="carsGrid">
+
+      <div class="car-card" data-index="0">
+        <div class="card-badge">Best Seller</div>
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=85&auto=format&fit=crop" alt="Porsche 911" class="card-img" loading="lazy"/>
+          <div class="card-overlay"></div>
+          <div class="card-quick-info">
+            <span>320 km/h</span><span>|</span><span>2.8s</span><span>|</span><span>650 hp</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Porsche</div>
+          <h3 class="card-name">911 Turbo S</h3>
+          <p class="card-desc">The icon reinvented — razor-sharp handling meets brutal turbo thrust.</p>
+          <div class="card-footer">
+            <div class="card-price">$230,000</div>
+            <a href="#contact" class="card-btn">Configure &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card featured-card" data-index="1">
+        <div class="card-badge hot">New Arrival</div>
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=85&auto=format&fit=crop" alt="BMW M4" class="card-img" loading="lazy"/>
+          <div class="card-overlay"></div>
+          <div class="card-quick-info">
+            <span>290 km/h</span><span>|</span><span>3.5s</span><span>|</span><span>510 hp</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">BMW</div>
+          <h3 class="card-name">M4 Competition</h3>
+          <p class="card-desc">Aggressive aerodynamics, twin-turbo inline-six, and M-specific chassis.</p>
+          <div class="card-footer">
+            <div class="card-price">$85,000</div>
+            <a href="#contact" class="card-btn">Configure &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-index="2">
+        <div class="card-badge electric">Electric</div>
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=85&auto=format&fit=crop" alt="Tesla Model S Plaid" class="card-img" loading="lazy"/>
+          <div class="card-overlay"></div>
+          <div class="card-quick-info">
+            <span>322 km/h</span><span>|</span><span>1.99s</span><span>|</span><span>1020 hp</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Tesla</div>
+          <h3 class="card-name">Model S Plaid</h3>
+          <p class="card-desc">Tri-motor all-electric beast — the fastest production sedan on the planet.</p>
+          <div class="card-footer">
+            <div class="card-price">$140,000</div>
+            <a href="#contact" class="card-btn">Configure &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-index="3">
+        <div class="card-badge">Limited</div>
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&q=85&auto=format&fit=crop" alt="Ferrari 488" class="card-img" loading="lazy"/>
+          <div class="card-overlay"></div>
+          <div class="card-quick-info">
+            <span>330 km/h</span><span>|</span><span>3.0s</span><span>|</span><span>660 hp</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Ferrari</div>
+          <h3 class="card-name">488 Pista</h3>
+          <p class="card-desc">Ferrari's most track-focused mid-engine berlinetta with racing DNA.</p>
+          <div class="card-footer">
+            <div class="card-price">$420,000</div>
+            <a href="#contact" class="card-btn">Configure &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-index="4">
+        <div class="card-badge">Hyper</div>
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1514867644123-6385d58d3cd4?w=800&q=85&auto=format&fit=crop" alt="Lamborghini Huracan" class="card-img" loading="lazy"/>
+          <div class="card-overlay"></div>
+          <div class="card-quick-info">
+            <span>340 km/h</span><span>|</span><span>2.9s</span><span>|</span><span>640 hp</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Lamborghini</div>
+          <h3 class="card-name">Hurac&aacute;n EVO</h3>
+          <p class="card-desc">Naturally aspirated V10 fury with all-wheel torque vectoring.</p>
+          <div class="card-footer">
+            <div class="card-price">$280,000</div>
+            <a href="#contact" class="card-btn">Configure &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card" data-index="5">
+        <div class="card-badge">Iconic</div>
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=800&q=85&auto=format&fit=crop" alt="Mercedes AMG GT" class="card-img" loading="lazy"/>
+          <div class="card-overlay"></div>
+          <div class="card-quick-info">
+            <span>315 km/h</span><span>|</span><span>3.2s</span><span>|</span><span>577 hp</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-brand">Mercedes-AMG</div>
+          <h3 class="card-name">GT Black Series</h3>
+          <p class="card-desc">AMG's most extreme road car — carbon fiber and raw performance.</p>
+          <div class="card-footer">
+            <div class="card-price">$335,000</div>
+            <a href="#contact" class="card-btn">Configure &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SHOWCASE / SPOTLIGHT -->
+  <section class="showcase" id="showcase">
+    <div class="showcase-inner">
+      <div class="showcase-text">
+        <span class="section-tag" data-scroll>SPOTLIGHT</span>
+        <h2 class="section-title" data-scroll>
+          The <span class="gradient-text">Pinnacle</span><br/>of Performance
+        </h2>
+        <p class="showcase-desc" data-scroll>
+          The VelocityX Edition One is more than a car — it's a statement.
+          Handcrafted carbon fiber, bespoke interior, and a twin-turbo V12
+          delivering 900 horsepower. Only 50 units worldwide.
+        </p>
+        <ul class="showcase-features" data-scroll>
+          <li>
+            <span class="feat-icon">&#9889;</span>
+            <div>
+              <strong>900 HP Twin-Turbo V12</strong>
+              <p>0-100 in 2.3 seconds flat</p>
+            </div>
+          </li>
+          <li>
+            <span class="feat-icon">&#127942;</span>
+            <div>
+              <strong>Full Carbon Fiber Monocoque</strong>
+              <p>Weighing just 1,380 kg</p>
+            </div>
+          </li>
+          <li>
+            <span class="feat-icon">&#127919;</span>
+            <div>
+              <strong>Active Aero System</strong>
+              <p>800 kg downforce at top speed</p>
+            </div>
+          </li>
+        </ul>
+        <a href="#contact" class="btn-primary showcase-btn" data-scroll>
+          <span>Request Brochure</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="showcase-visual" id="showcaseVisual">
+        <div class="showcase-ring ring1"></div>
+        <div class="showcase-ring ring2"></div>
+        <div class="showcase-ring ring3"></div>
+        <img
+          src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=900&q=90&auto=format&fit=crop"
+          alt="VelocityX Edition One"
+          class="showcase-car"
+          id="showcaseCar"
+          loading="lazy"
+        />
+        <div class="showcase-data-points">
+          <div class="data-point dp1">
+            <div class="dp-line"></div>
+            <div class="dp-label">Active Aero<br/><strong>Engaged</strong></div>
+          </div>
+          <div class="data-point dp2">
+            <div class="dp-line"></div>
+            <div class="dp-label">V12 Engine<br/><strong>900 HP</strong></div>
+          </div>
+          <div class="data-point dp3">
+            <div class="dp-line"></div>
+            <div class="dp-label">Carbon Fiber<br/><strong>Body</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS COUNTER -->
+  <section class="specs" id="specs">
+    <div class="specs-bg"></div>
+    <div class="section-header">
+      <span class="section-tag">ENGINEERING</span>
+      <h2 class="section-title">By The <span class="gradient-text">Numbers</span></h2>
+    </div>
+    <div class="specs-grid">
+      <div class="spec-block" data-scroll>
+        <div class="spec-icon">&#128640;</div>
+        <div class="spec-value"><span class="count-num" data-target="320">0</span><span>+</span></div>
+        <div class="spec-label">km/h Top Speed</div>
+      </div>
+      <div class="spec-block" data-scroll>
+        <div class="spec-icon">&#9889;</div>
+        <div class="spec-value"><span class="count-num" data-target="1020">0</span><span></span></div>
+        <div class="spec-label">Horsepower Peak</div>
+      </div>
+      <div class="spec-block" data-scroll>
+        <div class="spec-icon">&#127950;</div>
+        <div class="spec-value"><span class="count-num" data-target="50">0</span><span>+</span></div>
+        <div class="spec-label">Exclusive Models</div>
+      </div>
+      <div class="spec-block" data-scroll>
+        <div class="spec-icon">&#127757;</div>
+        <div class="spec-value"><span class="count-num" data-target="120">0</span><span>+</span></div>
+        <div class="spec-label">Countries Served</div>
+      </div>
+      <div class="spec-block" data-scroll>
+        <div class="spec-icon">&#127942;</div>
+        <div class="spec-value"><span class="count-num" data-target="200">0</span><span>+</span></div>
+        <div class="spec-label">Awards Won</div>
+      </div>
+      <div class="spec-block" data-scroll>
+        <div class="spec-icon">&#128142;</div>
+        <div class="spec-value"><span class="count-num" data-target="15">0</span><span>k+</span></div>
+        <div class="spec-label">Happy Owners</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-header">
+      <span class="section-tag" data-scroll>GALLERY</span>
+      <h2 class="section-title" data-scroll>
+        Pure <span class="gradient-text">Aesthetics</span>
+      </h2>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item large" data-scroll>
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1000&q=85&auto=format&fit=crop" alt="Luxury sports car" loading="lazy"/>
+        <div class="gallery-overlay"><span>Supercar Collection</span></div>
+      </div>
+      <div class="gallery-item" data-scroll>
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&q=85&auto=format&fit=crop" alt="Sports car detail" loading="lazy"/>
+        <div class="gallery-overlay"><span>Interior Luxury</span></div>
+      </div>
+      <div class="gallery-item" data-scroll>
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&q=85&auto=format&fit=crop" alt="Night drive" loading="lazy"/>
+        <div class="gallery-overlay"><span>Night Drive</span></div>
+      </div>
+      <div class="gallery-item tall" data-scroll>
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=85&auto=format&fit=crop" alt="Race track" loading="lazy"/>
+        <div class="gallery-overlay"><span>Track Ready</span></div>
+      </div>
+      <div class="gallery-item" data-scroll>
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=85&auto=format&fit=crop" alt="Sport car" loading="lazy"/>
+        <div class="gallery-overlay"><span>Pure Performance</span></div>
+      </div>
+      <div class="gallery-item" data-scroll>
+        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&q=85&auto=format&fit=crop" alt="Luxury detail" loading="lazy"/>
+        <div class="gallery-overlay"><span>Bespoke Details</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <span class="section-tag" data-scroll>REVIEWS</span>
+      <h2 class="section-title" data-scroll>
+        Owner <span class="gradient-text">Stories</span>
+      </h2>
+    </div>
+    <div class="testimonials-track-wrap">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testi-card">
+          <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testi-text">"Stepping into VelocityX was like entering another dimension. The Porsche 911 Turbo S I purchased exceeds every expectation. Pure automotive art."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=11" alt="James Whitmore"/>
+            <div>
+              <strong>James Whitmore</strong>
+              <span>CEO, Whitmore Capital</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testi-text">"The Tesla Model S Plaid changed my life. VelocityX made the whole experience seamless — from selection to delivery. Absolutely world-class service."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=5" alt="Sofia Martinez"/>
+            <div>
+              <strong>Sofia Martinez</strong>
+              <span>Tech Entrepreneur</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testi-text">"My Ferrari 488 Pista is the crown jewel of my collection. VelocityX curated the perfect spec and the delivery event was nothing short of spectacular."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=33" alt="Alexander Voss"/>
+            <div>
+              <strong>Alexander Voss</strong>
+              <span>Racing Enthusiast</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testi-text">"The Lamborghini Hurac&aacute;n EVO from VelocityX is breathtaking. Every drive feels like a track day. The team's expertise and passion is unmatched."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=47" alt="Nathan Cross"/>
+            <div>
+              <strong>Nathan Cross</strong>
+              <span>Motorsport Investor</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testi-text">"VelocityX doesn't just sell cars — they sell dreams. My AMG GT Black Series arrived in a private ceremony. Goosebumps every single time."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=25" alt="Isabella Chen"/>
+            <div>
+              <strong>Isabella Chen</strong>
+              <span>Art Director &amp; Collector</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button class="testi-btn" id="testiPrev">&#8592;</button>
+      <div class="testi-dots" id="testiDots">
+        <span class="testi-dot active"></span>
+        <span class="testi-dot"></span>
+        <span class="testi-dot"></span>
+        <span class="testi-dot"></span>
+        <span class="testi-dot"></span>
+      </div>
+      <button class="testi-btn" id="testiNext">&#8594;</button>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <span class="section-tag" data-scroll>GET IN TOUCH</span>
+        <h2 class="section-title" data-scroll>
+          Start Your <span class="gradient-text">Journey</span>
+        </h2>
+        <p data-scroll>
+          Reserve your dream car or book an exclusive private test drive.
+          Our concierge team is available 24/7.
+        </p>
+        <div class="contact-info" data-scroll>
+          <div class="info-row">
+            <span class="info-icon">&#128205;</span>
+            <span>VelocityX Tower, Auto Boulevard, Dubai, UAE</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">&#128222;</span>
+            <span>+971 800 VELOCITY</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">&#9993;</span>
+            <span>hello@velocityx.com</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-scroll>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" placeholder="James" required />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Whitmore" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="james@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="carModel">Interested Model</label>
+          <select id="carModel" name="carModel">
+            <option value="">Select a model...</option>
+            <option>Porsche 911 Turbo S</option>
+            <option>BMW M4 Competition</option>
+            <option>Tesla Model S Plaid</option>
+            <option>Ferrari 488 Pista</option>
+            <option>Lamborghini Hurac&aacute;n EVO</option>
+            <option>Mercedes-AMG GT Black Series</option>
+            <option>VelocityX Edition One</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="I'm interested in booking a test drive..." rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-primary form-submit" id="formSubmit">
+          <span>Send Request</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon">&#11041;</span>
+          <span class="logo-text">VelocityX</span>
+        </div>
+        <p>Redefining automotive excellence since 2010. Your dream car, our passion.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">IG</a>
+          <a href="#" class="social-link" aria-label="Twitter">TW</a>
+          <a href="#" class="social-link" aria-label="YouTube">YT</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">LI</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Models</h4>
+          <a href="#">Sports Cars</a>
+          <a href="#">Supercars</a>
+          <a href="#">Electric</a>
+          <a href="#">SUV</a>
+          <a href="#">Hypercars</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#">Test Drive</a>
+          <a href="#">Financing</a>
+          <a href="#">Trade-In</a>
+          <a href="#">Concierge</a>
+          <a href="#">Delivery</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Partners</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 VelocityX. All rights reserved. Crafted with passion.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
